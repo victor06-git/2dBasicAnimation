@@ -27,7 +27,7 @@ public class Main extends ApplicationAdapter {
     public void create() {
 
         // Load the sprite sheet as a Texture
-        walkSheet = new Texture(Gdx.files.internal("sprite_animation.png"));
+        walkSheet = new Texture(Gdx.files.internal("animation_sheet.png"));
 
         // Use the split utility method to create a 2D array of TextureRegions. This is
         // possible because this sprite sheet contains frames of equal size and they are
